@@ -1,0 +1,60 @@
+{
+  "model": "BAAI/bge-small-en-v1.5",
+  "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "results": [
+    {
+      "device": "cpu",
+      "batch_size": 8,
+      "passages": 256,
+      "repeats": 5,
+      "median_seconds": 1.7788,
+      "min_seconds": 1.7361,
+      "passages_per_second": 143.92
+    },
+    {
+      "device": "cpu",
+      "batch_size": 16,
+      "passages": 256,
+      "repeats": 5,
+      "median_seconds": 1.7799,
+      "min_seconds": 1.7236,
+      "passages_per_second": 143.83
+    },
+    {
+      "device": "cpu",
+      "batch_size": 32,
+      "passages": 256,
+      "repeats": 5,
+      "median_seconds": 1.8096,
+      "min_seconds": 1.7537,
+      "passages_per_second": 141.47
+    },
+    {
+      "device": "mps",
+      "batch_size": 8,
+      "passages": 256,
+      "repeats": 5,
+      "median_seconds": 0.5193,
+      "min_seconds": 0.5188,
+      "passages_per_second": 492.96
+    },
+    {
+      "device": "mps",
+      "batch_size": 16,
+      "passages": 256,
+      "repeats": 5,
+      "median_seconds": 0.4613,
+      "min_seconds": 0.4564,
+      "passages_per_second": 554.94
+    },
+    {
+      "device": "mps",
+      "batch_size": 32,
+      "passages": 256,
+      "repeats": 5,
+      "median_seconds": 0.4482,
+      "min_seconds": 0.4395,
+      "passages_per_second": 571.2
+    }
+  ]
+}

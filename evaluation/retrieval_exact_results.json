@@ -1,0 +1,44 @@
+{
+  "k": 5,
+  "vector_mode": "exact",
+  "unique_questions": 5,
+  "repeats": 3,
+  "document_ids": [
+    "1973566a-10e8-4ecb-b1a9-628cee05b009",
+    "f7e5734e-f7fa-4354-a3c8-da05c3f37301"
+  ],
+  "results": {
+    "semantic": {
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "median_server_ms": 19.93,
+      "median_client_ms": 23.4,
+      "samples": 15
+    },
+    "keyword": {
+      "recall_at_k": 1.0,
+      "mrr_at_k": 0.9,
+      "ndcg_at_k": 0.9262,
+      "median_server_ms": 4.24,
+      "median_client_ms": 6.54,
+      "samples": 15
+    },
+    "hybrid": {
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "median_server_ms": 18.44,
+      "median_client_ms": 21.45,
+      "samples": 15
+    },
+    "hybrid_rerank": {
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "ndcg_at_k": 0.9839,
+      "median_server_ms": 26.04,
+      "median_client_ms": 28.28,
+      "samples": 15
+    }
+  }
+}

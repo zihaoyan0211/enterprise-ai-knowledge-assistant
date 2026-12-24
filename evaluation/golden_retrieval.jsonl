@@ -1,0 +1,5 @@
+{"query":"How many days of annual paid vacation do employees receive?","keyword_query":"vacation OR leave","relevant":[{"filename":"employee_handbook.pdf","chunk_index":0,"grade":3}]}
+{"query":"What is the paid sick leave entitlement?","keyword_query":"sick leave","relevant":[{"filename":"employee_handbook.pdf","chunk_index":1,"grade":3}]}
+{"query":"How much money can employees spend on professional development?","keyword_query":"training OR development","relevant":[{"filename":"employee_handbook.pdf","chunk_index":2,"grade":3}]}
+{"query":"How often may full-time staff work from home and who must approve it?","keyword_query":"remote OR approval","relevant":[{"filename":"remote_work_policy.docx","chunk_index":0,"grade":3},{"filename":"remote_work_policy.docx","chunk_index":1,"grade":3}]}
+{"query":"What benefits do employees receive for vacation and professional development?","keyword_query":"vacation OR development","relevant":[{"filename":"employee_handbook.pdf","chunk_index":0,"grade":3},{"filename":"employee_handbook.pdf","chunk_index":2,"grade":3}]}

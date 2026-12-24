@@ -1,0 +1,13 @@
+# Module11: run Prometheus on private network; mount a secret file.
+# This is an example, not a complete Compose deployment.
+global:
+  scrape_interval: 15s
+scrape_configs:
+  - job_name: enterprise-ai-api
+    metrics_path: /metrics
+    authorization:
+      type: Bearer
+      credentials_file: /run/secrets/metrics_token
+    static_configs:
+      # Docker Compose network target to be aligned in Module 11.
+      - targets: ["api:8000"]
